@@ -7,7 +7,7 @@ This repository contains the deterministic entry writer for the Make Fun competi
 Run:
 
 ```bash
-python3 main.py
+node main.ts
 ```
 
 The script resolves its own location, derives the absolute harness directory, and writes the UTF-8 prompt artifact to `/output/entry.txt`. The artifact is a fixed string with no network, clock, randomness, or external dependencies, and is designed to satisfy the competition's inclusive 1–1000 character, non-whitespace gate.
